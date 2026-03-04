@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PEOPLE'S MINI HUB - EC TUBE</title>
+    <style>
+        body { margin: 0; background: #05080f; color: white; font-family: 'Segoe UI', sans-serif; padding-top: 85px; }
+        
+        /* Header & Search Area */
+        header { background: #1a1f2e; height: 75px; display: flex; align-items: center; justify-content: space-between; padding: 0 30px; position: fixed; top: 0; width: 100%; z-index: 1000; border-bottom: 2px solid gold; box-shadow: 0 5px 15px rgba(0,0,0,0.5); }
+        .logo { font-size: 22px; font-weight: 900; color: gold; text-transform: uppercase; letter-spacing: 1px; }
+        .logo span { color: #fff; }
+        .search-area { display: flex; gap: 10px; width: 50%; }
+        input[type="text"] { flex: 1; padding: 12px 20px; border-radius: 30px; border: 1px solid gold; background: #000; color: white; outline: none; }
+        .play-btn { padding: 10px 25px; background: gold; border: none; border-radius: 30px; font-weight: bold; cursor: pointer; color: black; transition: 0.3s; }
+        .play-btn:hover { background: #fff; transform: scale(1.05); }
+
+        /* Main Layout */
+        .container { display: flex; max-width: 1400px; margin: 0 auto; gap: 20px; padding: 20px; }
+        .main { flex: 2.5; }
+        
+        /* Player Design */
+        .player-wrapper { position: relative; border-radius: 15px; border: 2px solid gold; overflow: hidden; background: #000; box-shadow: 0 0 25px rgba(255, 215, 0, 0.2); }
+        .player-box { width: 100%; aspect-ratio: 16/9; }
+        
+        /* Mask for YouTube Logo */
+        .logo-mask { position: absolute; bottom: 45px; right: 12px; width: 100px; height: 35px; background: #000; z-index: 10; display: flex; align-items: center; justify-content: center; border: 1px solid #333; border-radius: 5px; pointer-events: none; }
+        .logo-mask span { color: gold; font-size: 10px; font-weight: bold; }
+        .player-footer { background: #000; padding: 12px; text-align: center; color: gold; font-weight: bold; letter-spacing: 2px; border-top: 1px solid #222; }
+
+        /* Sidebar Playlist */
+        .sidebar { flex: 1; background: #0f172a; padding: 20px; border-radius: 15px; border: 1px solid #1e293b; max-height: 650px; overflow-y: auto; }
+        .sidebar h3 { color: gold; border-bottom: 1px solid #334155; padding-bottom: 10px; margin-top: 15px; font-size: 16px; }
+        .playlist-item { padding: 12px; border-bottom: 1px solid #1e293b; cursor: pointer; font-size: 13px; transition: 0.3s; border-left: 3px solid transparent; }
+        .playlist-item:hover { background: rgba(255, 215, 0, 0.1); border-left: 3px solid gold; color: gold; }
+        
+        .news-item { border-left: 3px solid #ff4444 !important; }
+
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-thumb { background: gold; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">PEOPLE'S <span>MINI HUB</span></div>
+    <div class="search-area">
+        <input type="text" id="videoUrl" placeholder="Paste YouTube Link Here...">
+        <button class="play-btn" onclick="playNow()">PLAY</button>
+    </div>
+</header>
+
+<div class="container">
+    <div class="main">
+        <div class="player-wrapper">
+            <div class="player-box" id="displayArea">
+                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/qADSRBl-L7M?autoplay=1&color=white&modestbranding=1&rel=0" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="logo-mask"><span>EC TUBE PRO</span></div>
+            <div class="player-footer">EC TUBE - PREMIUM EDITION</div>
+        </div>
+        <h2 style="color: gold; margin-top: 25px;">Welcome to EC TUBE</h2>
+        <p style="color: #94a3b8;">നിങ്ങളുടെ പ്രിയപ്പെട്ട വീഡിയോകൾ ഒരു പുതിയ രൂപത്തിൽ ആസ്വദിക്കാം.</p>
+    </div>
+
+    <div class="sidebar">
+        <h3>LATEST VIDEOS</h3>
+<h3>EC PLAYLIST</h3>
+        <div class="playlist-item" onclick="loadVideo('nkaYS6mhVmw')">Malayalam Video 1</div>
+        <div class="playlist-item" onclick="loadVideo('qBZmHsm44NU')">Malayalam Video 2</div>
+        <div class="playlist-item" onclick="loadVideo('ki9pDBkPu1g')">Malayalam Video 3</div>
+        <div class="playlist-item" onclick="loadVideo('igA8H77D1CY')">Malayalam Video 4</div>
+        <div class="playlist-item" onclick="loadVideo('yC8IYOws7Xo')">Malayalam Video 5</div>
+        <div class="playlist-item" onclick="loadVideo('5C_U7So9YCg')">Malayalam Video 6</div>
+        <div class="playlist-item" onclick="loadVideo('2VgU4BRKSaw')">Malayalam Video 7</div>
+        <div class="playlist-item" onclick="loadVideo('izJy-4dTxxU')">Malayalam Video 8</div>
+        <div class="playlist-item" onclick="loadVideo('m3neK_Y6ARU')">Malayalam Video 9</div>
+        <div class="playlist-item" onclick="loadVideo('MJBsaMKKzj0')">Malayalam Video 10</div>
+        <div class="playlist-item" onclick="loadVideo('Cl2wRCkoL0I')">Malayalam Video 11</div>
+        <div class="playlist-item" onclick="loadVideo('bs7Wx1iom0o')">Malayalam Video 12</div>
+        <div class="playlist-item" onclick="loadVideo('Uc76QV2ImGM')">Malayalam Video 13</div>
+        <div class="playlist-item" onclick="loadVideo('4bhIxSI0_mA')">Malayalam Video 14</div>
+        <div class="playlist-item" onclick="loadVideo('ToZs_GSij8U')">Malayalam Video 15</div>
+        <div class="playlist-item" onclick="loadVideo('GhoPdNUbtAs')">Malayalam Video 16</div>
+        <div class="playlist-item" onclick="loadVideo('yS3F3gq_0zM')">Malayalam Video 17</div>
+        <div class="playlist-item" onclick="loadVideo('Cvdoo4cKsYY')">Malayalam Video 18</div>
+        <div class="playlist-item" onclick="loadVideo('BpaobwH-pQQ')">Malayalam Video 19</div>
+        <div class="playlist-item" onclick="loadVideo('DZa6w1OWYZo')">Malayalam Video 20</div>
+        <div class="playlist-item" onclick="loadVideo('tnUApaINfwg')">Malayalam Video 21</div>
+        <div class="playlist-item" onclick="loadVideo('24VcLBVoVMk')">Malayalam Video 22</div>
+        <div class="playlist-item" onclick="loadVideo('qADSRBl-L7M')">New Video 1</div>
+        <div class="playlist-item" onclick="loadVideo('Xr2I8a9_J2E')">New Video 2</div>
+        <div class="playlist-item" onclick="loadVideo('aIV1tODAak0')">New Video 3</div>
+        <div class="playlist-item" onclick="loadVideo('QIg1WhPHUpw')">New Video 4</div>
+        <div class="playlist-item" onclick="loadVideo('t_YEp_nxrUk')">New Video 5</div>
+        <div class="playlist-item" onclick="loadVideo('SYPxB8LRUBU')">Chess Analysis Match</div>
+
+        <h3>PREMIUM CHANNELS</h3>
+        <div class="playlist-item" onclick="loadChannel('UCCkEVXPH6u0lViQZvXKHGCA')">🌐 Arif Hussain Theruvath</div>
+        <div class="playlist-item" onclick="loadChannel('UC8reIuKIDp-z9fA-2u9X7Vw')">📺 Shekinah News</div>
+        <div class="playlist-item" onclick="loadChannel('UC-k_y5hD6_3m6R3z5N7Jt7w')">🧠 Neuronz</div>
+
+        <h3 style="color: #ff4444;">LIVE NEWS</h3>
+        <div class="playlist-item news-item" onclick="loadVideo('1wECsnGZcfc')">24 News Live</div>
+        <div class="playlist-item news-item" onclick="loadVideo('tgBTspqA5nY')">Manorama News Live</div>
+        <div class="playlist-item news-item" onclick="loadVideo('nObUcHKZEGY')">Reporter TV Live</div>
+    </div>
+</div>
+
+<script>
+    function playNow() {
+        var input = document.getElementById('videoUrl').value;
+        var videoId = "";
+        if (input.includes("v=")) { videoId = input.split('v=')[1].split('&')[0]; }
+        else if (input.includes("youtu.be/")) { videoId = input.split('/').pop().split('?')[0]; }
+        if (videoId) { loadVideo(videoId); }
+    }
+
+    function loadVideo(id) {
+        document.getElementById('displayArea').innerHTML = 
+            '<iframe width="100%" height="100%" src="https://www.youtube.com/embed/' + id + '?autoplay=1&color=white&modestbranding=1&rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+    }
+
+    function loadChannel(channelId) {
+        var playlistId = channelId.replace('UC', 'UU');
+        document.getElementById('displayArea').innerHTML = 
+            '<iframe width="100%" height="100%" src="https://www.youtube.com/embed/videoseries?list=' + playlistId + '&color=white&modestbranding=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+    }
+</script>
+
+</body>
+</html>
